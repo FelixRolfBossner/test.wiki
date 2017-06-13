@@ -147,15 +147,11 @@ The statement type ***"DNA Statement"*** represents a text portion of your raw d
 
 Furthermore the pop-up window depicted in *figure 13* shows, that each variable is assigned to a specific data type: While "person", "organization" and "concept" - according to their nature as nominal variables - will be coded by a short text, "agreement" as a dichotomous variable will be coded as a [boolean data type](https://en.wikipedia.org/wiki/Boolean_data_type#Python.2C_Ruby.2C_and_JavaScript), which accordingly only allows for two forms (either agreement or non-agreement). Neither the data type nor the name of the variables can be changed directly. However by selecting a variable and clicking on the ***"Trash"-symbol*** (on the right side of the "Add Variable"-button, *cf. 4, figure 13*) you can delete a variable and subsequently replace it by a new one. Generating a new variable - either to replace one of the preconfigured variables or because you are interested in further or other than the preset variables - is possible in five simple steps:
 
-      1.  You have to ***select a existing variable*** in order to activate the variable menu (*cf. 1, figure 13*)
-
-       2.  Now you can enter the ***name*** of the new variable in the ***text field*** at the bottom of the pop-up window (*cf. 2, figure 13*). For example, in *figure 13* we are interested in collecting the age of the person who makes the statement. Please note, that DNA does not allow spaces in variable names: Putting a space in the variable name will disable the "Add Variable"-button necessary for step 4.
-
-       3.  Now you can choose the ***data type*** of your variable by ***clicking*** on one of the ***four options***. In our example, we choose the option "integer", as the age of a person is neither a nominal nor a dichotomous variable, but an [integer number](https://en.wikipedia.org/wiki/Integer_(computer_science)) (*cf. 3, figure 13*). 
-
-       4.  You have to click on the ***"Add-Variable"***-button, which has the form of a ***green plus-symbol*** (*cf. 4, figure 13*). If this button is disabled, you probably did not select a existing variable (step 1) or have a space in your variable name (cf. step 4).
-
-       5.  Click the ***"OK"***-button to confirm your choices (*cf. 5, figure 13*).
+1.  You have to ***select a existing variable*** in order to activate the variable menu (*cf. 1, figure 13*)  
+2.  Now you can enter the ***name*** of the new variable in the ***text field*** at the bottom of the pop-up window (*cf. 2, figure 13*). For example, in *figure 13* we are interested in collecting the age of the person who makes the statement. Please note, that DNA does not allow spaces in variable names: Putting a space in the variable name will disable the "Add Variable"-button necessary for step 4.
+3.  Now you can choose the ***data type*** of your variable by ***clicking*** on one of the ***four options***. In our example, we choose the option "integer", as the age of a person is neither a nominal nor a dichotomous variable, but an [integer number](https://en.wikipedia.org/wiki/Integer_(computer_science)) (*cf. 3, figure 13*). 
+4.  You have to click on the ***"Add-Variable"***-button, which has the form of a ***green plus-symbol*** (*cf. 4, figure 13*). If this button is disabled, you probably did not select a existing variable (step 1) or have a space in your variable name (cf. step 4).
+5.  Click the ***"OK"***-button to confirm your choices (*cf. 5, figure 13*).
 
 Please note, that - for the statement type "DNA Statement" - you should only specify variables, in which you have an actual research interest and that accordingly have to be coded for all statements by all coders. If you are interested in additional and optional informations about some statements, you can specify them as variables of the other preconfigured statement type - ***"Annotation"***.
 
